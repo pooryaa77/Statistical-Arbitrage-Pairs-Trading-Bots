@@ -1,0 +1,3 @@
+Ticket,Pair_Name,Timeframe,Symbol,Type,Volume,Entry_Time,Entry_Z_Score,Spread_Pips,Entry_Reason,Exit_Time,Exit_Z_Score,Exit_Reason,PnL
+335973828,CADCHF_USDCHF_5m,5m,CADCHF,Short,0.1,2026-05-15 19:20:04,2.08,0.1,Entry (Z=2.08),2026-05-15 19:52:03,3.56,Z-Score SL Hit,-1.78
+335973832,CADCHF_USDCHF_5m,5m,USDCHF,Long,0.02,2026-05-15 19:20:04,2.08,0.6,Entry (Z=2.08),2026-05-15 19:52:03,3.56,Z-Score SL Hit,-1.53

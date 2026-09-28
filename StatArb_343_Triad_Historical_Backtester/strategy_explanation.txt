@@ -1,0 +1,33 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        StatArb 343 (Triad Cointegration) Historical Backtesting Suite
+Category:         Statistical Arbitrage & Pairs Trading Bot
+Instruments:      Forex Currency Triads / Historical Data
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Event-driven backtesting engine for the 3-asset synthetic cointegration Triad arbitrage strategy (Module 343).
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Replays historical data across 3 cointegrated assets, computing 3-way synthetic spreads, Z-scores, and simulated multi-ticket fills.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+Simulates 3-leg entries and exits with slippage modeling.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Full trade history exported to backtest_trade_history.csv and master journal.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+Backtester.py, StatArb343.py, backtest_trade_history.csv, statarb_results.csv.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

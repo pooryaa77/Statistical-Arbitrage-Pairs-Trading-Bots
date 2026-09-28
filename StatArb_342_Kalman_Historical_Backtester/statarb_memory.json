@@ -1,0 +1,115 @@
+{
+    "PAIRS": {
+        "AUDCHF_CADCHF_1d": {
+            "status": "flat",
+            "tickets": []
+        },
+        "AUDUSD_NZDUSD_4h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURJPY_GBPJPY_1h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURNZD_GBPNZD_1h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURAUD_GBPAUD_1h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURCAD_GBPCAD_1h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURUSD_GBPUSD_1h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURCHF_GBPCHF_1h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURJPY_GBPJPY_15m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURNZD_GBPNZD_15m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURCAD_GBPCAD_15m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "CHFJPY_EURJPY_15m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "AUDJPY_CADJPY_15m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURAUD_GBPAUD_5m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURUSD_GBPUSD_5m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURNZD_GBPNZD_5m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "EURSEK_USDSEK_5m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "CADCHF_USDCHF_5m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "GBPUSD_NZDUSD_5m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "CADJPY_GBPJPY_5m": {
+            "status": "short_spread",
+            "tickets": [
+                1104,
+                1105
+            ],
+            "leg1_sym": "CADJPY",
+            "leg2_sym": "GBPJPY",
+            "anc_mean": -14.195012960149043,
+            "anc_std": 0.0651688650190389
+        }
+    },
+    "TRIADS": {
+        "JPY_TRIAD_1d": {
+            "status": "flat",
+            "tickets": []
+        },
+        "JPY_TRIAD_4h": {
+            "status": "flat",
+            "tickets": []
+        },
+        "CHF_TRIAD_15m": {
+            "status": "flat",
+            "tickets": []
+        },
+        "GBP_TRIAD_15m": {
+            "status": "flat",
+            "tickets": []
+        }
+    },
+    "BASKETS": {
+        "CHF_BASKET_4H": {
+            "status": "flat",
+            "tickets": []
+        }
+    }
+}

@@ -1,0 +1,33 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Pairs Trading Adaptive Kalman Spread Engine
+Category:         Statistical Arbitrage & Pairs Trading Bot
+Instruments:      Forex Currency Pairs / Multi-Timeframe
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Dedicated 2-asset pairs trading engine using Kalman Filter state tracking to generate real-time synthetic spreads and Z-score triggers.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Online Kalman Filter tracks measurement and process noise to isolate the stationary residual spread between pair legs.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+Z-score mean reversion execution on MT5.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Hedge ratio delta-neutral position sizing.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+StatArb342.py.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

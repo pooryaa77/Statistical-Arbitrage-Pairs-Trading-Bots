@@ -1,0 +1,33 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        Multi-Pair Spread Z-Score Real-Time Execution Engine v2
+Category:         Statistical Arbitrage & Pairs Trading Bot
+Instruments:      Forex Currency Pairs / Multi-Timeframe
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Refined statistical arbitrage live trading bot featuring dynamic hedge ratio updates, active spread slippage protection, and automated trade journaling.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Monitors multi-pair price streams in real-time on MetaTrader 5, calculating continuous Z-Score deviations with adaptive lookback windows.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+Mean reversion entry at +/- 2.0 Z-Score; exit at 0.0 Z-Score or +/- 3.5 SL.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Spread guardrails aborting order entry if live bid-ask spread exceeds threshold.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+stat_arb_bot.py.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================

@@ -1,0 +1,33 @@
+================================================================================
+BOT STRATEGY SPECIFICATION & ARCHITECTURE
+================================================================================
+Bot Title:        StatArb 343 Hurst Regime Filter Backtesting Suite
+Category:         Statistical Arbitrage & Pairs Trading Bot
+Instruments:      Forex Currency Triads / Historical Data
+Execution Engine: MetaTrader 5 (MT5) / Python API
+================================================================================
+
+1. EXECUTIVE SUMMARY & STRATEGY OVERVIEW
+--------------------------------------------------------------------------------
+Historical backtesting suite evaluating the performance enhancement of Hurst Exponent mean-reversion filtering on Triad arbitrage.
+
+2. MATHEMATICAL & TECHNICAL FOUNDATION
+--------------------------------------------------------------------------------
+Compares triad performance with and without the Hurst Exponent regime filter, demonstrating significant reduction in maximum drawdown.
+
+3. ENTRY & EXIT EXECUTION RULES
+--------------------------------------------------------------------------------
+Filtered entries on H < 0.45 regime validation.
+
+4. RISK MANAGEMENT & POSITION SIZING
+--------------------------------------------------------------------------------
+Sharpe ratio, profit factor, and drawdown metrics exported to CSV.
+
+5. FILE STRUCTURE & SCRIPT ROLES
+--------------------------------------------------------------------------------
+Backtester.py, StatArb343.py, backtest_trade_history.csv, statarb_results.csv.
+
+================================================================================
+Note: All credentials, passwords, and API keys have been sanitized and moved to
+environment variable lookups (MT5_LOGIN, MT5_PASSWORD, OPENROUTER_API_KEY).
+================================================================================
